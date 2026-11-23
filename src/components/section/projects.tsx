@@ -6,20 +6,20 @@ const projects = [
     title: "Aplikasi Kasir (POS)",
     subtitle: "Next.js, TypeScript, MySQL",
     image: "/images/foto-project2.png",
-    href: "#",
+    href: "/projects/aplikasi_kasir",
   },
   {
     title: "Sistem Peminjaman Buku",
     subtitle: "Next.js, MySQL",
     image: "/images/foto-project3.png",
-    href: "#",
+    href: "/projects/sistem_peminjaman_buku",
   },
   {
     title: "Sistem Inventory",
     subtitle: "Laravel, Bootstrap, MySQL",
     
     image: "/images/foto-project1.png",
-    href: "#",
+    href: "/projects/sistem_inventory",
   },
 ];
 
