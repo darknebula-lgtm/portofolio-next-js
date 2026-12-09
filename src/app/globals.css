@@ -10,5 +10,15 @@ body {
 }
 
 section[id] {
-  scroll-margin-top: 5rem;
+  scroll-margin-top: 5.5rem;
+}
+
+.bg-dot-grid {
+  background-image: radial-gradient(circle, rgba(34, 197, 94, 0.28) 1.2px, transparent 1.2px);
+  background-size: 16px 16px;
+}
+
+.bg-dot-grid-neutral {
+  background-image: radial-gradient(circle, rgba(163, 163, 163, 0.35) 1.2px, transparent 1.2px);
+  background-size: 16px 16px;
 }

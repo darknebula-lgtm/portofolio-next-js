@@ -5,8 +5,9 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Portofolio | Nama Kamu",
-  description: "Website portofolio pribadi mahasiswa Sistem Informasi.",
+  title: "Virgy Syahry — Web Developer & Sistem Informasi",
+  description:
+    "Portofolio pribadi Virgy Syahry, mahasiswa Sistem Informasi yang berfokus pada pengembangan aplikasi web modern, basis data, dan analisis data.",
 };
 
 export default function RootLayout({

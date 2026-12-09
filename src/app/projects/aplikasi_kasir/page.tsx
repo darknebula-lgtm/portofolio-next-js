@@ -1,4 +1,5 @@
 import Navbar from "@/components/layout/navbar";
+import Footer from "@/components/section/footer";
 import Link from "next/link";
 import Image from "next/image";
 import {
@@ -57,13 +58,13 @@ export default function POSProjectPage() {
   return (
 <>      
 <Navbar />
-    <main className="min-h-screen bg-[#fafafa] px-6 pb-20 pt-28">
+    <main className="min-h-screen bg-[#fafafa] px-6 pb-20 pt-14">
       <div className="mx-auto max-w-5xl">
 
         {/* Back Button */}
         <Link
           href="/#projects"
-          className="mb-10 inline-flex items-center gap-2 text-sm font-medium text-neutral-500 transition hover:text-blue-600"
+          className="mb-10 inline-flex items-center gap-2 text-sm font-medium text-neutral-500 transition hover:text-green-600"
         >
           <ArrowLeft size={17} />
           Kembali ke Portfolio
@@ -71,7 +72,7 @@ export default function POSProjectPage() {
 
         {/* Project Header */}
         <div className="max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-500">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-green-500">
             Detail Proyek
           </p>
 
@@ -120,7 +121,7 @@ export default function POSProjectPage() {
 
         {/* About Project */}
         <section className="mt-16">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-500">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-green-500">
             Tentang Proyek
           </p>
 
@@ -147,7 +148,7 @@ export default function POSProjectPage() {
 
         {/* Features */}
         <section className="mt-16">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-500">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-green-500">
             Fitur Aplikasi
           </p>
 
@@ -164,7 +165,7 @@ export default function POSProjectPage() {
                   key={feature.title}
                   className="rounded-2xl border border-neutral-200/80 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-neutral-900/5"
                 >
-                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-50 text-blue-600">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-green-50 text-green-600">
                     <Icon size={21} />
                   </div>
 
@@ -183,7 +184,7 @@ export default function POSProjectPage() {
 
         {/* Technologies */}
         <section className="mt-16">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-500">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-green-500">
             Development
           </p>
 
@@ -207,7 +208,7 @@ export default function POSProjectPage() {
         <div className="mt-20 border-t border-neutral-200 pt-8">
           <Link
             href="/#projects"
-            className="group inline-flex items-center gap-2 text-sm font-semibold text-neutral-700 transition hover:text-blue-600"
+            className="group inline-flex items-center gap-2 text-sm font-semibold text-neutral-700 transition hover:text-green-600"
           >
             Lihat Proyek Lainnya
             <ArrowUpRight
@@ -219,6 +220,7 @@ export default function POSProjectPage() {
 
       </div>
     </main>
+    <Footer />
 </>
   );
 }
